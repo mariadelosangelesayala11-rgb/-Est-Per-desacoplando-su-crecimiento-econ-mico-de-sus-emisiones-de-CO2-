@@ -1,0 +1,39 @@
+{
+  "log": {
+    "registros_originales": 56269,
+    "columnas_originales": 79,
+    "duplicados": 0,
+    "quitados_agregados_regiones": 7963,
+    "quitados_fuera_de_latam": 43856,
+    "quitados_antes_1990": 3766,
+    "faltantes_antes_co2_pc": 0,
+    "faltantes_gdp": 57,
+    "ultimo_anio": 2025,
+    "paises_excluidos_serie_incompleta": [],
+    "registros_finales": 684,
+    "paises_finales": 19
+  },
+  "peru": {
+    "pc_1990": 0.97,
+    "pc_ult": 2.0,
+    "var_pc": 104.8,
+    "co2_1990": 21.43,
+    "co2_ult": 69.0,
+    "var_total": 221.9,
+    "rank_pc_ult": 12,
+    "n": 19,
+    "mediana_latam_pc_ult": 2.17,
+    "corr_log_pib_co2": 0.971,
+    "gdp_idx_final": 330.0,
+    "co2_idx_final": 287.0,
+    "anio_gdp_final": 2022,
+    "mezcla_%": {
+      "coal_co2": 3.3,
+      "oil_co2": 61.5,
+      "gas_co2": 28.3,
+      "cement_co2": 6.9
+    }
+  },
+  "mayor_var_pc": "El Salvador",
+  "menor_var_pc": "Venezuela"
+}
